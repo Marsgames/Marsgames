@@ -61,7 +61,7 @@ Among the projects I worked on, you can find
 - [GearHelper](https://www.curseforge.com/wow/addons/gearhelper) - World of Warcraft addon that helps player to decide which item should be equipped (350k+ downloads)
 - GT Manager [Website](https://tinydigitalfactory.com/gt-manager/) | [iOS](https://apps.apple.com/dz/app/gt-manager/id1537951774?l=fr) | [Android](https://play.google.com/store/apps/details?id=com.TDF.GTM&hl=fr&gl=US&pli=1) - Mobile video game about managing a GT car team.
 - [Serious Game PFS VR](https://www.poleformation-sante.fr/chambre-des-erreurs-realite-virtuelle/) - VR Serious Game developed under Unreal Engine to train nurses (developed during Covid-19 pandemic)
-- [WarLogs](https://www.curseforge.com/wow/addons/raidlogs) - World of Warcraft addon shows you in-game a score representing how much a player knows a boss fight
+- [RaidLogs](https://www.curseforge.com/wow/addons/raidlogs) - World of Warcraft addon shows you in-game a score representing how much a player knows a boss fight
 - [N-OC](https://www.navblue.aero/product/n-ops-and-crew/) - Navblue Ops & Crew is an operations control & crew management solution for airline companies developed by Navblue, an Airbus company.
 
 <br/>
