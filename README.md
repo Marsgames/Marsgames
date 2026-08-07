@@ -22,12 +22,13 @@ Hey, I'm Raphaël, a French versatile developer.
 I'm passionate about video games and computer science. I'm a neophile, I love learning new things and I'm always looking for new challenges. <br/>
 To me, the most important thing is to be able to work on interesting projects, and to work with interesting people.
 
-
 To reach this goal, I'm currently working at
+
 - [Headcrab](https://headcrab.fr) a video games studio, as CEO and developer.
 - [Capgemini](https://www.capgemini.com) the #1 French IT company, as Software Engineer.
 
 When I'm not working, I like:
+
 - 🎮 Playing Video games
 - 🏍️ Motorbiking
 - 💻 Working on differents projects
@@ -46,16 +47,18 @@ When I'm not working, I like:
 <br/>
 
 # 🧑‍💻 About my projects
+
 You can find on this git many of my public projects, such as<br>
+
 - [**Gearhelper**](https://github.com/Marsgames/GearHelper), one of my most popular project, a World of Warcraft addon created to help people making choice between the item they just looted and the one already equipped.
 <!-- - [RaidLogs](https://github.com/Marsgames/RaidLogs), my latest World of Warcraft addon. It is a project allowing players to find in-game their personnal logs (player stats about killing some bosses), and the logs of othere players. this project makes me learn and work with AWS. -->
 
 You can also find some other elements on my [Gist](https://gist.github.com/marsgames).
 
-
 My application [**Coming Soon**](https://apps.apple.com/fr/app/coming-soon/id1628414836) - referencing upcoming events (movies, series, video games, and more) - is available on the App Store.
 
 Among the projects I worked on, you can find
+
 - [Coming Soon](https://apps.apple.com/fr/app/coming-soon/id1628414836) - iOS application referencing upcoming events
 - [Headcrab App](https://testflight.apple.com/join/vKDCeKk3) - iOS application demonstrating the development capabilities of the [Headcrab](https://www.headcrab.fr) company
 - [GearHelper](https://www.curseforge.com/wow/addons/gearhelper) - World of Warcraft addon that helps player to decide which item should be equipped (350k+ downloads)
@@ -71,7 +74,7 @@ Among the projects I worked on, you can find
 <br/>
 
 <!--
-🌱 I'm currently learning 🌱 
+🌱 I'm currently learning 🌱
 - Machine Learning. I'm working on a Unity lib that will helps developers to test their *hypercasual games*
 - Some DevOps (Grafana, Docker, Kubernetes, Vagrant, etc...)
 -->
@@ -92,10 +95,12 @@ Here are some ideas to get you started:
 -->
 
 # 🔗 Links
+
 You can find me on:
-- [Curriculum vitæ](https://github.com/Marsgames/Marsgames/blob/main/CV_RD_01_04_2024.pdf) (FR)
+
+- [Curriculum vitæ](https://github.com/Marsgames/Marsgames/blob/main/CV/CV_RD_01_08_2026.pdf) (FR)
 - [Dossier de compétences](https://www.doyoubuzz.com/daumas-r) (FR)
-- [Portfolio](https://raphdaumas.wixsite.com/portfolio) (FR / EN)
+<!-- - [Portfolio](https://raphdaumas.wixsite.com/portfolio) (FR / EN)-->
 - [LinkedIn](https://fr.linkedin.com/in/rdaumas) (FR / EN)
 - [YouTube](https://www.youtube.com/user/Marsgamess)
 - [Discord](http://discordapp.com/users/228593357092421642)
@@ -164,9 +169,11 @@ You can find me on:
 <br/>
 
 ---
+
 <!-- https://home.aveek.io/GitHub-Profile-Badges/ -->
 
 ### What I use almost every days:
+
 ![.NET](https://img.shields.io/badge/.NET-512BD4.svg?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Apple](https://img.shields.io/badge/Apple-000000.svg?style=for-the-badge&logo=Apple&logoColor=white)
 ![C#](https://img.shields.io/badge/C#-512BD4.svg?style=for-the-badge&logo=C#&logoColor=white)
@@ -200,6 +207,7 @@ You can find me on:
 ![Xcode](https://img.shields.io/badge/Xcode-147EFB.svg?style=for-the-badge&logo=Xcode&logoColor=white)
 
 ### What I have used / use occasionally:
+
 ![AWS](https://img.shields.io/badge/Amazon%20AWS-232F3E.svg?style=for-the-badge&logo=Amazon-AWS&logoColor=white)
 ![Android](https://img.shields.io/badge/Android%20Studio-3DDC84.svg?style=for-the-badge&logo=Android-Studio&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00878F.svg?style=for-the-badge&logo=Arduino&logoColor=white)
@@ -265,9 +273,10 @@ You can find me on:
 ![XAML](https://img.shields.io/badge/XAML-0C54C2.svg?style=for-the-badge&logo=XAML&logoColor=white)
 
 ---
+
 <!--
 <br/>
- 
+
 ### What I use almost every days:
 <p>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apple/apple-original.svg" title="Apple" alt="Apple" width="40" height="40">
@@ -352,4 +361,4 @@ You can find me on:
 
 <br/>
 
-*"Prenez la décision qui vous fera une bonne histoire à raconter."*
+_"Prenez la décision qui vous fera une bonne histoire à raconter."_
