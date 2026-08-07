@@ -98,7 +98,7 @@ Here are some ideas to get you started:
 
 You can find me on:
 
-- [Curriculum vitæ](https://github.com/Marsgames/Marsgames/blob/main/CV/CV_RD_01_08_2026.pdf) (FR)
+- [Curriculum vitæ](https://github.com/Marsgames/Marsgames/blob/main/CV/CV_RD_2026_08.pdf) (FR)
 - [Dossier de compétences](https://www.doyoubuzz.com/daumas-r) (FR)
 <!-- - [Portfolio](https://raphdaumas.wixsite.com/portfolio) (FR / EN)-->
 - [LinkedIn](https://fr.linkedin.com/in/rdaumas) (FR / EN)
